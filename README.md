@@ -1,9 +1,11 @@
 <h1 align="center">Hi there, I'm Sadia Akter Afrin 👋</h1>
-<h3 align="center">Flutter Developer @ AppifyLab · Mobile apps for EzyCourse, EzyCommunity & EzyStage · Bangladesh 🇧🇩</h3>
+<h3 align="center">Flutter Developer @ AppifyLab · ~5 years in mobile · Mobile apps for EzyCourse, EzyCommunity & EzyStage · Bangladesh 🇧🇩</h3>
 
 ---
 
-I spend most of my time in **Flutter** — building and shipping the mobile apps behind a multi-tenant LMS, community and live-event platform: real-time chat, live audio/video, offline-tolerant networking, and white-label builds that go out to the App Store and Play Store under each customer's own brand.
+Almost **5 years** in mobile development. I spend most of my time in **Flutter** — building and shipping the mobile apps behind a multi-tenant LMS, community and live-event platform: real-time chat, live audio/video, offline-tolerant networking, and white-label builds that go out to the App Store and Play Store under each customer's own brand.
+
+I build with **AI coding agents** every day and know which skills still matter when they do the typing: clear specs, architecture that stays easy to change, reliability on bad networks, UX details, and reviewing every line before it ships.
 
 ## 🔭 What I'm up to
 
